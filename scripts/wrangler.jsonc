@@ -1,0 +1,8 @@
+{
+  "name": "gaozixu-arxiv-recommendations",
+  "main": "arxiv-worker.js",
+  "compatibility_date": "2026-10-01",
+  "vars": {
+    "ALLOWED_ORIGINS": "https://zixugao1.github.io"
+  }
+}

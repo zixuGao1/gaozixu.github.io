@@ -1,0 +1,21 @@
+{
+  "paragraphs": [
+    [
+      {
+        "text": "I’m Zixu Gao. This is my personal academic website."
+      }
+    ],
+    [
+      {
+        "text": "You can find my public repositories and activity on "
+      },
+      {
+        "text": "GitHub",
+        "href": "https://github.com/zixuGao1"
+      },
+      {
+        "text": "."
+      }
+    ]
+  ]
+}
